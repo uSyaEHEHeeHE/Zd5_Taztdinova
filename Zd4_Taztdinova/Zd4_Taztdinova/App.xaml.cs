@@ -13,11 +13,8 @@ namespace Zd4_Taztdinova
         {
             InitializeComponent();
 
-            var tabbedPage = new TabbedPage();
-            tabbedPage.Children.Add(new Views.CreditCalculatorPage() { Title = "Кредитный калькулятор" });
-            tabbedPage.Children.Add(new Views.CurrencyPage() { Title = "Курсы валют" });
+            MainPage = new NavigationPage(new Views.WelcomePage());
 
-            MainPage = tabbedPage;
         }
 
         protected override void OnStart() { }

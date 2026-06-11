@@ -16,7 +16,6 @@ namespace Zd4_Taztdinova.Views
         {
             InitializeComponent();
 
-            // По умолчанию выбран аннуитетный платёж
             PaymentTypePicker.SelectedIndex = 0;
 
             AmountEntry.TextChanged += OnCalculate;
@@ -47,7 +46,7 @@ namespace Zd4_Taztdinova.Views
             {
                 MonthlyPaymentLabel.Text = "Ежемесячный платеж: ...";
                 TotalPaymentLabel.Text = "Общая сумма: ...";
-                OverpaymentLabel.Text = "Переплата: ....";
+                OverpaymentLabel.Text = "Переплата: ...";
                 return;
             }
 
@@ -55,11 +54,9 @@ namespace Zd4_Taztdinova.Views
             double monthlyRate = yearlyRate / 100 / 12;
 
             int selectedType = PaymentTypePicker.SelectedIndex;
+            double totalPayment = 0;
+            string monthlyText = "";
 
-            double totalPayment;
-            string monthlyText;
-
-            // 0 - Аннуитетный, 1 - Дифференцированный, 2 - Фиксированный
             if (selectedType == 0) // АННУИТЕТНЫЙ
             {
                 double monthlyPayment;
@@ -73,6 +70,7 @@ namespace Zd4_Taztdinova.Views
                     monthlyPayment = amount / months;
                 }
                 totalPayment = monthlyPayment * months;
+
                 monthlyText = $"Ежемесячный платеж: {monthlyPayment:F2} ₽";
             }
             else if (selectedType == 1) // ДИФФЕРЕНЦИРОВАННЫЙ
@@ -81,25 +79,19 @@ namespace Zd4_Taztdinova.Views
                 double firstPayment = principalPerMonth + (amount * monthlyRate);
                 double lastPayment = principalPerMonth + (principalPerMonth * monthlyRate);
                 totalPayment = amount * (1 + monthlyRate * (months + 1) / 2);
-                monthlyText = $"Платёж: от {firstPayment:F2} до {lastPayment:F2} ₽";
+
+                monthlyText = $"Ежемесячный платеж: ...";
             }
             else // ФИКСИРОВАННЫЙ
             {
                 double fixedCommission = 500;
-
-                // Сумма основного долга в месяц
                 double principalPerMonth = amount / months;
-
-                // Проценты за первый месяц
                 double firstMonthInterest = amount * monthlyRate;
-
-                // Ежемесячный платёж = долг + фикс.комиссия + проценты
                 double monthlyPayment = principalPerMonth + fixedCommission + firstMonthInterest;
-
-                // Общая сумма = платёж * количество месяцев
                 totalPayment = monthlyPayment * months;
 
-                monthlyText = $"Ежемесячный платеж (фикс.): {monthlyPayment:F2} ₽";
+
+                monthlyText = $"Ежемесячный платеж: ...";
             }
 
             double overpayment = totalPayment - amount;

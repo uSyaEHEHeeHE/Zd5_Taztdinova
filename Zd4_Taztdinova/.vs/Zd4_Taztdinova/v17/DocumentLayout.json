@@ -3,16 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|c:\\users\\st310-07\\desktop\\zd4_taztdinova\\zd4_taztdinova\\zd4_taztdinova\\views\\creditcalculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|solutionrelative:zd4_taztdinova\\views\\creditcalculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|c:\\users\\st310-07\\desktop\\zd4_taztdinova\\zd4_taztdinova\\zd4_taztdinova\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|solutionrelative:zd4_taztdinova\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|c:\\users\\st310-07\\desktop\\zd4_taztdinova\\zd4_taztdinova\\zd4_taztdinova\\views\\currencypage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|solutionrelative:zd4_taztdinova\\views\\currencypage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|c:\\users\\st310-07\\desktop\\zd4_taztdinova\\zd4_taztdinova\\zd4_taztdinova\\views\\currencypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|solutionrelative:zd4_taztdinova\\views\\currencypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|c:\\users\\st310-07\\desktop\\zd4_taztdinova\\zd4_taztdinova\\zd4_taztdinova\\views\\currencypage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
-      "RelativeMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|solutionrelative:zd4_taztdinova\\views\\currencypage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+      "AbsoluteMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|c:\\users\\st310-07\\desktop\\zd4_taztdinova\\zd4_taztdinova\\zd4_taztdinova\\views\\creditcalculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|solutionrelative:zd4_taztdinova\\views\\creditcalculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|c:\\users\\st310-07\\desktop\\zd4_taztdinova\\zd4_taztdinova\\zd4_taztdinova\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|solutionrelative:zd4_taztdinova\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|c:\\users\\st310-07\\desktop\\zd4_taztdinova\\zd4_taztdinova\\zd4_taztdinova\\views\\welcomepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|solutionrelative:zd4_taztdinova\\views\\welcomepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|c:\\users\\st310-07\\desktop\\zd4_taztdinova\\zd4_taztdinova\\zd4_taztdinova\\views\\welcomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|solutionrelative:zd4_taztdinova\\views\\welcomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A177881A-419B-40A6-B7BB-A48DDEE31B53}|Zd4_Taztdinova\\Zd4_Taztdinova.csproj|c:\\users\\st310-07\\desktop\\zd4_taztdinova\\zd4_taztdinova\\zd4_taztdinova\\views\\creditcalculatorpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
@@ -26,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,33 +50,85 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WelcomePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\Views\\WelcomePage.xaml.cs",
+              "RelativeDocumentMoniker": "Zd4_Taztdinova\\Views\\WelcomePage.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\Views\\WelcomePage.xaml.cs",
+              "RelativeToolTip": "Zd4_Taztdinova\\Views\\WelcomePage.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:44:02.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WelcomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\Views\\WelcomePage.xaml",
+              "RelativeDocumentMoniker": "Zd4_Taztdinova\\Views\\WelcomePage.xaml",
+              "ToolTip": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\Views\\WelcomePage.xaml",
+              "RelativeToolTip": "Zd4_Taztdinova\\Views\\WelcomePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T07:43:15.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Zd4_Taztdinova\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\App.xaml.cs",
+              "RelativeToolTip": "Zd4_Taztdinova\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:40:58.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "styles.css",
+              "DocumentMoniker": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\styles.css",
+              "RelativeDocumentMoniker": "Zd4_Taztdinova\\styles.css",
+              "ToolTip": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\styles.css",
+              "RelativeToolTip": "Zd4_Taztdinova\\styles.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-11T07:33:27.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "CreditCalculatorPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\Views\\CreditCalculatorPage.xaml.cs",
               "RelativeDocumentMoniker": "Zd4_Taztdinova\\Views\\CreditCalculatorPage.xaml.cs",
               "ToolTip": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\Views\\CreditCalculatorPage.xaml.cs",
               "RelativeToolTip": "Zd4_Taztdinova\\Views\\CreditCalculatorPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAABTAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwGgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-11T05:35:45.401Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "CurrencyPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\Views\\CurrencyPage.xaml.cs",
               "RelativeDocumentMoniker": "Zd4_Taztdinova\\Views\\CurrencyPage.xaml.cs",
               "ToolTip": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\Views\\CurrencyPage.xaml.cs",
               "RelativeToolTip": "Zd4_Taztdinova\\Views\\CurrencyPage.xaml.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-11T05:35:23.762Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "CurrencyPage.xaml",
               "DocumentMoniker": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\Views\\CurrencyPage.xaml",
               "RelativeDocumentMoniker": "Zd4_Taztdinova\\Views\\CurrencyPage.xaml",
@@ -73,7 +141,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "CreditCalculatorPage.xaml",
               "DocumentMoniker": "C:\\Users\\st310-07\\Desktop\\Zd4_Taztdinova\\Zd4_Taztdinova\\Zd4_Taztdinova\\Views\\CreditCalculatorPage.xaml",
               "RelativeDocumentMoniker": "Zd4_Taztdinova\\Views\\CreditCalculatorPage.xaml",

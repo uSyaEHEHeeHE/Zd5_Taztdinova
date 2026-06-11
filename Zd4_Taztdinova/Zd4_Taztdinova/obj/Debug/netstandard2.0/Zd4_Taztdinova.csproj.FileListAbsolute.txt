@@ -20,3 +20,6 @@ C:\Users\st310-07\Desktop\Zd4_Taztdinova\Zd4_Taztdinova\Zd4_Taztdinova\obj\Debug
 C:\Users\st310-07\Desktop\Zd4_Taztdinova\Zd4_Taztdinova\Zd4_Taztdinova\obj\Debug\netstandard2.0\refint\Zd4_Taztdinova.dll
 C:\Users\st310-07\Desktop\Zd4_Taztdinova\Zd4_Taztdinova\Zd4_Taztdinova\obj\Debug\netstandard2.0\Zd4_Taztdinova.pdb
 C:\Users\st310-07\Desktop\Zd4_Taztdinova\Zd4_Taztdinova\Zd4_Taztdinova\obj\Debug\netstandard2.0\Views\CurrencyPage.xaml.g.cs
+C:\Users\st310-07\Desktop\Zd4_Taztdinova\Zd4_Taztdinova\Zd4_Taztdinova\obj\Debug\netstandard2.0\Zd4_Taztdinova.sourcelink.json
+C:\Users\st310-07\Desktop\Zd4_Taztdinova\Zd4_Taztdinova\Zd4_Taztdinova\obj\Debug\netstandard2.0\styles.css.g.cs
+C:\Users\st310-07\Desktop\Zd4_Taztdinova\Zd4_Taztdinova\Zd4_Taztdinova\obj\Debug\netstandard2.0\Views\WelcomePage.xaml.g.cs
