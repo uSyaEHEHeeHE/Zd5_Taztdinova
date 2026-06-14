@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<CarouselPage xmlns="http://xamarin.com/schemas/2014/forms"
+              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+              x:Class="Zd4_Taztdinova.Views.MainCarouselPage"
+              Title="">
+    <!-- Дочерние экраны добавляются в коде, чтобы передать фамилию пользователя.
+         Первый экран - курсы валют (2-й экран), второй - кредитный калькулятор (3-й экран).
+         Листание между ними выполняется свайпом за счёт макета CarouselPage. -->
+</CarouselPage>

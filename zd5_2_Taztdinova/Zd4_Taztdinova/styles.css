@@ -1,0 +1,90 @@
+/* ====================================================== */
+/*  Стили командных элементов. Вариант 2 - синяя гамма.   */
+/* ====================================================== */
+
+/* Общий фон страниц */
+contentpage {
+    background-color: #EAF2FB;
+}
+
+/* Заголовок экрана приветствия */
+#welcomeHeader {
+    color: #1565C0;
+    font-size: 28;
+    font-weight: bold;
+    text-align: center;
+    margin: 20;
+}
+
+/* Обычные подписи */
+label {
+    color: #1A2A3A;
+    font-size: 14;
+}
+
+/* Поля ввода */
+entry {
+    background-color: white;
+    border-color: #2196F3;
+    border-width: 1;
+    padding: 10;
+}
+
+/* Кнопка входа Sign In */
+.signinButton {
+    background-color: #2196F3;
+    color: white;
+    font-size: 16;
+    font-weight: bold;
+    margin: 20 0 10 0;
+    padding: 12;
+}
+
+/* Кнопка Static на третьем экране (вариант 2) */
+.static-button {
+    background-color: #1976D2;
+    color: white;
+    font-size: 16;
+    font-weight: bold;
+    margin: 10 0 10 0;
+    padding: 12;
+}
+
+/* Плашка с фамилией пользователя (стилизована как кнопка Sign In) */
+.user-plate {
+    background-color: #2196F3;
+    color: white;
+    font-size: 18;
+    font-weight: bold;
+    text-align: center;
+    padding: 12;
+    margin: 0 0 10 0;
+}
+
+/* Подпись результата кнопки Static */
+.static-result {
+    color: #1565C0;
+    font-size: 18;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Подпись ошибки */
+.errorLabel {
+    color: #E53935;
+    font-size: 12;
+    text-align: center;
+}
+
+/* Рамки-карточки */
+frame {
+    border-color: #2196F3;
+    background-color: white;
+    margin: 20;
+    padding: 15;
+}
+
+/* Выпадающий список (командный элемент) */
+picker {
+    color: #1565C0;
+}
